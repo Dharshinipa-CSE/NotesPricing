@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section aria-labelledby="heading">
+      <h2 id="heading">Pick your NoteNest plan</h2>
+      <p class="intro">Pay yearly and save about 20%.</p>
+
+      <div class="toggle" role="group" aria-label="Billing cycle">
+        <button type="button" id="monthly" class="active" aria-pressed="true">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+      </div>
+
+      <div class="grid">
+      <article class="card">
+        <h3>Starter</h3>
+        <p class="desc">For trying it out</p>
+        <p class="cost">₹<span class="price" data-monthly="199" data-yearly="1,910">199</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>50 notes</li>
+          <li>1 GB storage</li>
+          <li>Phone and web access</li>
+          <li>Basic search</li>
+          <li>Email support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Starter">Choose Starter</button>
+      </article>
+
+      <article class="card popular">
+        <span class="ribbon">Popular</span>
+        <h3>Pro</h3>
+        <p class="desc">For regular students</p>
+        <p class="cost">₹<span class="price" data-monthly="499" data-yearly="4,790">499</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>Unlimited notes</li>
+          <li>20 GB storage</li>
+          <li>Offline access</li>
+          <li>PDF export</li>
+          <li>Priority email support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Pro">Choose Pro</button>
+      </article>
+
+      <article class="card">
+        <span class="ribbon">Best Value</span>
+        <h3>Team</h3>
+        <p class="desc">For project groups of up to 5</p>
+        <p class="cost">₹<span class="price" data-monthly="999" data-yearly="9,590">999</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>Everything in Pro</li>
+          <li>100 GB shared storage</li>
+          <li>Shared folders</li>
+          <li>Member roles</li>
+          <li>Chat support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Team">Choose Team</button>
+      </article>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
